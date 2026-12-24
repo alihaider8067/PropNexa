@@ -1,0 +1,118 @@
+{
+  "kind": "collectionType",
+  "collectionName": "properties",
+  "info": {
+    "singularName": "property",
+    "pluralName": "properties",
+    "displayName": "Property"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
+    },
+    "price": {
+      "type": "biginteger",
+      "required": true
+    },
+    "areaSize": {
+      "type": "decimal",
+      "required": true
+    },
+    "areaUnit": {
+      "type": "enumeration",
+      "required": true,
+      "default": "marla",
+      "enum": [
+        "marla",
+        "kanal",
+        "sqft"
+      ]
+    },
+    "bedrooms": {
+      "type": "integer"
+    },
+    "WashRooms": {
+      "type": "integer"
+    },
+    "description": {
+      "type": "text"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "agent": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::agent.agent",
+      "mappedBy": "property"
+    },
+    "inquiries": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::inquiry.inquiry",
+      "mappedBy": "property"
+    },
+    "isFeatured": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "city": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::city.city",
+      "inversedBy": "properties"
+    },
+    "address": {
+      "type": "component",
+      "component": "shared.address",
+      "repeatable": false
+    },
+    "propertyType": {
+      "type": "enumeration",
+      "required": true,
+      "default": "house",
+      "enum": [
+        "plot",
+        "commercial",
+        "house"
+      ]
+    },
+    "listingStatus": {
+      "type": "enumeration",
+      "required": true,
+      "default": "pending",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "sold",
+        "rented"
+      ]
+    },
+    "purpose": {
+      "type": "enumeration",
+      "required": true,
+      "default": "sale ",
+      "enum": [
+        "sale",
+        "rent"
+      ]
+    }
+  }
+}

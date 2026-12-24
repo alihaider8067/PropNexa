@@ -1,0 +1,27 @@
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 34.58 34.58"
+  version="1.1">
+
+  <!-- Property / House Icon -->
+  <g fill="#3b3c98">
+    <path d="M2 16.5 L16 4 L30 16.5 L27.5 19 L16 8.8 L4.5 19 Z"/>
+    <path d="M5 17.5 L16 8.5 L27 17.5 V30 H5 Z"/>
+    <path d="M13 21 H19 V30 H13 Z" fill="#ffffff"/>
+    <path d="M8 19 H12 V23 H8 Z" fill="#ffffff"/>
+    <path d="M20 19 H24 V23 H20 Z" fill="#ffffff"/>
+  </g>
+
+  <!-- Brand Name -->
+  <text
+    x="40"
+    y="25"
+    font-family="Manrope, Arial, Helvetica, sans-serif"
+    font-size="28"
+    font-weight="800"
+    fill="#111111"
+    textLength="150"
+    lengthAdjust="spacingAndGlyphs">PropNexa</text>
+
+</svg>

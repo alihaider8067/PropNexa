@@ -1,0 +1,49 @@
+{
+  "kind": "singleType",
+  "collectionName": "settings",
+  "info": {
+    "singularName": "setting",
+    "pluralName": "settings",
+    "displayName": "WebsiteInfo"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "siteName": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "phone": {
+      "type": "string",
+      "maxLength": 12,
+      "required": true
+    },
+    "whatsapp": {
+      "type": "string",
+      "maxLength": 12
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "navLinks": {
+      "type": "component",
+      "component": "shared.nav-link",
+      "repeatable": true
+    },
+    "footerText": {
+      "type": "text"
+    }
+  }
+}

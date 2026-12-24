@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_addresses",
+  "info": {
+    "displayName": "address",
+    "icon": "house"
+  },
+  "options": {},
+  "attributes": {
+    "area": {
+      "type": "string",
+      "required": true
+    },
+    "street": {
+      "type": "string"
+    },
+    "MapLink": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
